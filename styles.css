@@ -1,0 +1,67 @@
+body { 
+    font-family: Arial, sans-serif; 
+    background-color: #f4f4f4; 
+    display: flex; 
+    justify-content: center; 
+    padding-top: 50px; 
+}
+
+.contenedor {
+    background: white; 
+    padding: 20px; 
+    border-radius: 8px; 
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); 
+    width: 300px; 
+}
+
+h1 { 
+    text-align: center; 
+    color: #333;
+}
+
+.input-grupo { 
+    display: flex; 
+    gap: 10px; 
+}
+
+input { 
+    flex-grow: 1; 
+    padding: 8px; 
+}
+
+button { 
+    padding: 8px; 
+    cursor: pointer; 
+    background-color: #28a745; 
+    color: white; 
+    border: none; 
+    border-radius: 4px; 
+}
+
+ul { 
+    list-style-type: none; 
+    padding: 0; 
+}
+
+li { 
+    background: #eee; 
+    margin: 5px 0; 
+    padding: 10px; 
+    display: flex; 
+    align-items: center; /* Alinea checkbox y texto verticalmente */
+    gap: 10px;           /* Espacio entre checkbox y texto */
+    border-radius: 4px; 
+}
+
+/* Clase para marcar la tarea como terminada */
+.completada { 
+    text-decoration: line-through; 
+    color: #888; 
+}
+
+.btn-eliminar { 
+    background-color: #dc3545; 
+    padding: 2px 8px; 
+    font-size: 12px;
+    margin-left: auto; /* Empuja el botón de borrar al final a la derecha */
+}
