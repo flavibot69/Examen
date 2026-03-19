@@ -48,12 +48,12 @@ li {
     margin: 5px 0; 
     padding: 10px; 
     display: flex; 
-    align-items: center; /* Alinea checkbox y texto verticalmente */
-    gap: 10px;           /* Espacio entre checkbox y texto */
+    align-items: center; 
+    gap: 10px;           
     border-radius: 4px; 
 }
 
-/* Clase para marcar la tarea como terminada */
+
 .completada { 
     text-decoration: line-through; 
     color: #888; 
@@ -63,5 +63,5 @@ li {
     background-color: #dc3545; 
     padding: 2px 8px; 
     font-size: 12px;
-    margin-left: auto; /* Empuja el botón de borrar al final a la derecha */
+    margin-left: auto; 
 }
